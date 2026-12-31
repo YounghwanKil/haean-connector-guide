@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>해안 커넥터: Claude로 만들고 웹에서 확정하는 시험지</title>
+<meta name="description" content="선생님의 Claude로 시험지를 만들고 웹에서 검수해 확정합니다. 예시 문항, 연결 방법, 검수 순서, 과목별 범위를 안내합니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="해안 커넥터">
+<meta property="og:title" content="해안 커넥터: Claude로 만들고 웹에서 확정하는 시험지">
+<meta property="og:description" content="선생님의 Claude로 시험지를 만들고 웹에서 검수해 확정합니다. 예시 문항, 연결 방법, 검수 순서, 과목별 범위를 안내합니다.">
+<meta property="og:image" content="https://younghwankil.github.io/haean-connector-guide/assets/video/guide-poster.jpg">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/haean-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="gnb">
+<div class="wrap gnb-bar">
+<a class="logo" href="./">해안 커넥터</a>
+<nav class="menu" aria-label="주 메뉴"><a href="./" aria-current="page">사용법</a><a href="samples/">예시 문항지</a><a href="video/">설치 영상</a><a href="https://haean.io">haean.io</a></nav>
+<details class="m-menu"><summary>메뉴</summary><nav aria-label="주 메뉴"><a href="./" aria-current="page">사용법</a><a href="samples/">예시 문항지</a><a href="video/">설치 영상</a><a href="https://haean.io">haean.io</a></nav></details>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero wrap" aria-labelledby="h1">
+<div class="hero-text">
+<h1 id="h1">Claude에게 말해 만들고,<br>웹에서 검수해 확정합니다</h1>
+<div><p class="lead">해안 커넥터는 선생님의 Claude에 시험지 만드는 도구를, 웹에는 검수 화면을 붙여 드립니다.</p>
+<div class="btns"><a class="btn" href="#connect">연결 방법</a><a class="btn sub" href="samples/">예시 문항지</a></div></div>
+</div>
+<div class="stage">
+<div class="sheet">
+<div class="sheet-top"><p>해안 커넥터 예시 문항</p><p><span class="stamp">초안</span>이름 ________</p></div>
+<div class="sheet-cols"><div>
+<article class="item" aria-label="1번 문항"><p class="item-tag">수학</p><div class="hs"><p class="stem"><b>1.</b> 부등식 <math><mrow><msub><mrow><mi mathvariant="normal">log</mi><mspace width=".12em"/></mrow><mn>2</mn></msub><mo stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>≤</mo><msub><mrow><mi mathvariant="normal">log</mi><mspace width=".12em"/></mrow><mn>4</mn></msub><mo stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo stretchy="false">)</mo></mrow></math>을 만족시키는 모든 정수 <span style="white-space:nowrap"><math><mrow><mi>x</mi></mrow></math>의</span> 값의 합은? [3점]</p><ul class="opts row"><li>① <math><mrow><mn>4</mn></mrow></math></li><li>② <math><mrow><mn>9</mn></mrow></math></li><li>③ <math><mrow><mn>12</mn></mrow></math></li><li>④ <math><mrow><mn>14</mn></mrow></math></li><li>⑤ <math><mrow><mn>15</mn></mrow></math></li></ul></div></article>
+<article class="item" aria-label="2번 문항"><p class="item-tag">수학</p><div class="hs"><p class="stem"><b>2.</b> 공차가 <span style="white-space:nowrap"><math><mrow><mn>0</mn></mrow></math>이</span> 아닌 등차수열 <span style="white-space:nowrap"><math><mrow><mo stretchy="false">{</mo><msub><mi>a</mi><mi>n</mi></msub><mo stretchy="false">}</mo></mrow></math>에</span> 대하여 <math><mrow><mo stretchy="false">(</mo><msub><mi>a</mi><mn>4</mn></msub><msup><mo stretchy="false">)</mo><mrow><mn>2</mn></mrow></msup><mo>=</mo><mo stretchy="false">(</mo><msub><mi>a</mi><mn>9</mn></msub><msup><mo stretchy="false">)</mo><mrow><mn>2</mn></mrow></msup></mrow></math>이고 <span style="white-space:nowrap"><math><mrow><msub><mi>a</mi><mn>2</mn></msub><mo>=</mo><mn>18</mn></mrow></math>일</span> 때, <math displaystyle="true" class="tall"><mrow><munderover><mo largeop="true">∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mrow><mrow><mn>10</mn></mrow></mrow></munderover><mo stretchy="false" form="prefix" lspace="0" rspace="0">|</mo><msub><mi>a</mi><mi>k</mi></msub><mo stretchy="false" form="postfix" lspace="0" rspace="0">|</mo></mrow></math>의 값을 구하시오. [4점]</p></div></article>
+<article class="item" aria-label="3번 문항"><p class="item-tag">한국사</p><div class="hs"><p class="stem"><b>3.</b> (가)~(다)를 일어난 순서대로 옳게 나열한 것은?</p><p class="given"><span class="ln">(가) 당 태종이 대군을 이끌고 고구려를 침입하였으나, 성안의 군사와 백성이 힘을 합쳐 안시성을 지켜 냈다.</span><span class="ln">(나) 신라군이 매소성에서 당의 군대를 크게 물리치고 한반도에서 당의 세력을 몰아낼 발판을 마련하였다.</span><span class="ln">(다) 사비로 향하던 김유신의 신라군이 황산벌에서 계백이 이끄는 결사대와 싸워 이겼다.</span></p><ul class="opts row three"><li>① (가)-(나)-(다)</li><li>② (가)-(다)-(나)</li><li>③ (나)-(가)-(다)</li><li>④ (나)-(다)-(가)</li><li>⑤ (다)-(가)-(나)</li></ul></div></article>
+</div><div>
+<article class="item" aria-label="4번 문항"><p class="item-tag">통합과학</p><div class="hs"><p class="stem"><b>4.</b> 그림은 안정된 생태계 (가)와 (나)에서 각 영양 단계의 에너지양을 나타낸 것이다.</p><figure style="width:100%"><svg viewBox="0 0 246 93" width="100%" role="img" aria-label="(가) 에너지양(상댓값): 생산자 1000, 1차 소비자 100, 2차 소비자 15. (나) 에너지양(상댓값): 생산자 2000, 1차 소비자 160, 2차 소비자 32." style="font-family:inherit"><svg viewBox="0 0 117 76" x="3.0" y="1.0" width="117.0" height="76.0" role="img" aria-label="에너지양(상댓값): 생산자 1000, 1차 소비자 100, 2차 소비자 15." style="font-family:inherit"><text x="81.8" y="10.0" font-size="8.6" text-anchor="middle" fill="#111">에너지양(상댓값)</text><rect x="47.6" y="54.0" width="68.4" height="19.0" fill="#ececec" stroke="#111" stroke-width="0.8"/><text x="81.8" y="66.5" font-size="8.6" text-anchor="middle" fill="#111">1000</text><text x="43.6" y="66.5" font-size="8.6" text-anchor="end" fill="#111">생산자</text><rect x="57.8" y="35.0" width="48.0" height="19.0" fill="#fff" stroke="#111" stroke-width="0.8"/><text x="81.8" y="47.5" font-size="8.6" text-anchor="middle" fill="#111">100</text><text x="43.6" y="47.5" font-size="8.6" text-anchor="end" fill="#111">1차 소비자</text><rect x="68.0" y="16.0" width="27.6" height="19.0" fill="#ececec" stroke="#111" stroke-width="0.8"/><text x="81.8" y="28.5" font-size="8.6" text-anchor="middle" fill="#111">15</text><text x="43.6" y="28.5" font-size="8.6" text-anchor="end" fill="#111">2차 소비자</text></svg><text x="61.5" y="88.0" font-size="8.6" text-anchor="middle" fill="#111">(가)</text><svg viewBox="0 0 117 76" x="126.0" y="1.0" width="117.0" height="76.0" role="img" aria-label="에너지양(상댓값): 생산자 2000, 1차 소비자 160, 2차 소비자 32." style="font-family:inherit"><text x="81.8" y="10.0" font-size="8.6" text-anchor="middle" fill="#111">에너지양(상댓값)</text><rect x="47.6" y="54.0" width="68.4" height="19.0" fill="#ececec" stroke="#111" stroke-width="0.8"/><text x="81.8" y="66.5" font-size="8.6" text-anchor="middle" fill="#111">2000</text><text x="43.6" y="66.5" font-size="8.6" text-anchor="end" fill="#111">생산자</text><rect x="57.8" y="35.0" width="48.0" height="19.0" fill="#fff" stroke="#111" stroke-width="0.8"/><text x="81.8" y="47.5" font-size="8.6" text-anchor="middle" fill="#111">160</text><text x="43.6" y="47.5" font-size="8.6" text-anchor="end" fill="#111">1차 소비자</text><rect x="68.0" y="16.0" width="27.6" height="19.0" fill="#ececec" stroke="#111" stroke-width="0.8"/><text x="81.8" y="28.5" font-size="8.6" text-anchor="middle" fill="#111">32</text><text x="43.6" y="28.5" font-size="8.6" text-anchor="end" fill="#111">2차 소비자</text></svg><text x="184.5" y="88.0" font-size="8.6" text-anchor="middle" fill="#111">(나)</text></svg></figure><p class="ask">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class="bogi"><b>&lt;보기&gt;</b><p class="st">ㄱ. 생산자의 에너지양에 대한 1차 소비자의 에너지양의 비율은 (가)가 (나)보다 크다.</p><p class="st">ㄴ. 1차 소비자의 에너지양에 대한 2차 소비자의 에너지양의 비율은 (가)가 (나)보다 크다.</p><p class="st">ㄷ. (나)에서 1차 소비자가 생명 활동에 쓴 에너지는 2차 소비자에게 전달된다.</p></div><ul class="opts row"><li>① ㄱ</li><li>② ㄷ</li><li>③ ㄱ, ㄴ</li><li>④ ㄱ, ㄷ</li><li>⑤ ㄴ, ㄷ</li></ul></div></article>
+</div></div>
+</div>
+<div class="after-sheet"><p>Claude와 해안 커넥터로 만든 문항입니다. 사람이 검수하기 전 초안입니다.</p>
+<details class="fold"><summary>정답 보기</summary><ol class="answers">
+<li><b>1번 ④</b> 1&lt;x≤5인 정수 2, 3, 4, 5를 더하면 14입니다.</li>
+<li><b>2번 104</b> 제6항까지는 양수, 제7항부터는 음수여서 72+32입니다.</li>
+<li><b>3번 ②</b> 안시성 전투(645), 황산벌 전투(660), 매소성 전투(675) 순서입니다.</li>
+<li><b>4번 ①</b> 생산자에 대한 1차 소비자의 비율은 (가) 10%, (나) 8%이므로 ㄱ만 옳습니다.</li>
+</ol></details></div>
+</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="flow">
+<div class="sec-head"><h2 id="flow">시험지 한 부가 나오기까지</h2></div>
+<ol class="flow">
+<li><p class="who">선생님</p><h3>말합니다</h3><p>“통합사회 5문항 만들어 줘”처럼 과목과 문항 수를 말합니다.</p></li>
+<li><p class="who">선생님의 Claude</p><h3>쓰고 저장합니다</h3><p>문항과 해설을 쓰면 해안 서버가 형식을 점검하고 식을 다시 계산합니다.</p></li>
+<li><p class="who">배정받은 검수자</p><h3>웹에서 봅니다</h3><p>문항마다 승인하거나 의견을 남깁니다. 의견은 Claude에게 말해 반영합니다.</p></li>
+<li><p class="who">배정받은 검수자</p><h3>확정합니다</h3><p>모든 문항을 승인하면 확정합니다. 문제지와 해설지가 PDF로 나옵니다.</p></li>
+</ol>
+<div class="roles"><h3>확인하지 못한 것은<br>사람에게 넘깁니다</h3>
+<p>서버는 계산으로 확인한 것과 형식만 확인한 것을 나누어 알려 줍니다. 개념 판단처럼 확인하지 못한 것은 사람이 확인할 것으로 따로 적습니다. 그래서 승인과 확정은 사람만 합니다.</p></div>
+</section>
+
+<section class="wrap sec split" id="connect" aria-labelledby="connect-h">
+<div class="aside"><h2 id="connect-h">Claude Code에 연결하기</h2>
+<p>시작하기 전에 해안에서 연결 주소와 열쇠를 받아 주세요. 지금은 공개 서비스 전이라 해안이 직접 드립니다.</p>
+<div class="btns"><a class="btn" href="https://haean.io">연결 문의하기</a><a class="btn sub" href="video/">영상으로 보기</a></div></div>
+<ol class="steps">
+<li><h3>Claude Code를 설치하고 로그인합니다</h3><p>설치 방법은 <a href="https://code.claude.com/docs">Claude Code 공식 문서</a>를 따라 주세요.</p></li>
+<li><h3>터미널에 연결 명령을 붙여 넣습니다</h3><p>밑줄 친 두 곳을 받은 주소와 열쇠로 바꿔 주세요.</p><div class="code" data-name="연결 명령"><pre><code>claude mcp add <span>--transport</span> http haean <mark>https://connector.example.com</mark>/mcp <span>--header</span> "Authorization: Bearer <span><mark>받은 열쇠</mark>"</span></code></pre></div>
+<p class="note">열쇠는 비밀번호와 같습니다. 메신저나 화면 공유에 드러나지 않게 해 주세요.</p></li>
+<li><h3>연결됐는지 확인합니다</h3><p>터미널에서 <kbd>claude</kbd>를 켜고 아래처럼 입력합니다. 목록에 haean이 연결됨으로 나오면 됩니다.</p><div class="code short" data-name="확인 명령"><pre><code>/mcp</code></pre></div></li>
+<li><h3>만들고 싶은 시험지를 말합니다</h3><p>과목과 문항 수를 말하면 됩니다. 난도나 자료 종류를 함께 말해도 좋습니다.</p><div class="code short" data-name="요청 문장"><pre><code>통합사회 5문항 만들어 줘</code></pre></div></li>
+</ol>
+</section>
+
+<section class="wrap sec" id="review" aria-labelledby="review-h">
+<div class="sec-head"><h2 id="review-h">웹에서 검수하고 확정하기</h2><p>아래는 통합과학 5문항을 처음부터 끝까지 검수한 실제 화면입니다. 이름은 예시로 바꿨습니다.</p></div>
+<ol class="tour">
+<li><div><p class="who">선생님</p><h3>검수 주소로 들어가 검수를 요청합니다</h3><p>Claude가 시험지를 만들면 검수 주소를 알려 줍니다. 해안에서 받은 아이디와 비밀번호로 로그인하세요.</p><p>문항을 읽어 보고 <b class="ui">검수 요청</b>을 누르면 운영자가 검수자를 정합니다.</p></div>
+<a class="shot" href="assets/img/tour-request.webp"><picture><source media="(max-width: 767.98px)" srcset="assets/img/tour-request-m.webp" width="1090" height="440"><img src="assets/img/tour-request.webp" width="1600" height="1014" loading="lazy" alt="4번 문항 옆에 지금 할 일과 검수 요청 단추, 기계 점검 결과가 나온 선생님 화면"></picture><span class="sr">크게 보기</span></a></li><li><div><p class="who">검수자</p><h3>문항마다 승인하거나 의견을 남깁니다</h3><p>고칠 곳이 있으면 선지나 보기를 눌러 자리를 고르고 이유와 제안을 적습니다.</p><p>문제가 없는 문항은 <b class="ui">승인</b>을 누릅니다.</p></div>
+<a class="shot" href="assets/img/tour-issue.webp"><picture><source media="(max-width: 767.98px)" srcset="assets/img/tour-issue-m.webp" width="1090" height="820"><img src="assets/img/tour-issue.webp" width="1600" height="1014" loading="lazy" alt="보기 ㄴ을 고르고 선생님께 보낼 이유와 제안을 적은 검수자 화면"></picture><span class="sr">크게 보기</span></a></li><li><div><p class="who">선생님</p><h3>Claude에게 고쳐 달라고 말합니다</h3><p>검수자가 남긴 의견이 <b class="ui">지금 할 일</b>에 모입니다.</p><p>Claude에게 “검수 의견 반영해 줘”라고 말하면 고친 문항만 바뀐 새 판본이 나옵니다.</p></div>
+<a class="shot" href="assets/img/tour-feedback.webp"><picture><source media="(max-width: 767.98px)" srcset="assets/img/tour-feedback-m.webp" width="1090" height="550"><img src="assets/img/tour-feedback.webp" width="1600" height="1014" loading="lazy" alt="검수자가 보낸 의견 1건과 Claude에게 할 말이 안내된 선생님 화면"></picture><span class="sr">크게 보기</span></a></li><li><div><p class="who">검수자</p><h3>앞 판본과 견주어 봅니다</h3><p><b class="ui">판본 비교</b>에서 바뀐 문항과 바뀐 낱말을 봅니다. 이 예시는 4번만 바뀌었고 나머지 문항은 승인이 그대로입니다.</p><p>확인했으면 의견을 <b class="ui">해결로 닫기</b>로 닫습니다.</p></div>
+<a class="shot" href="assets/img/tour-compare.webp"><picture><source media="(max-width: 767.98px)" srcset="assets/img/tour-compare-m.webp" width="1000" height="1370"><img src="assets/img/tour-compare.webp" width="1600" height="1014" loading="lazy" alt="1판과 2판의 4번 보기 ㄴ을 나란히 두고 바뀐 낱말을 표시한 판본 비교 화면"></picture><span class="sr">크게 보기</span></a></li><li><div><p class="who">검수자</p><h3>모두 승인한 뒤 확정합니다</h3><p>모든 문항을 승인하면 <b class="ui">시험지 확정</b>을 누를 수 있습니다.</p><p>선생님이 Claude에게 “승인된 시험지 뽑아 줘”라고 하면 ‘초안’ 표시가 없는 확정본 주소를 받습니다.</p></div>
+<a class="shot" href="assets/img/tour-final.webp"><picture><source media="(max-width: 767.98px)" srcset="assets/img/tour-final-m.webp" width="1090" height="872"><img src="assets/img/tour-final.webp" width="1600" height="1014" loading="lazy" alt="다섯 문항을 모두 승인해 시험지 확정 단추를 누를 수 있는 검수자 화면"></picture><span class="sr">크게 보기</span></a></li>
+</ol>
+</section>
+
+<section class="wrap sec" id="subjects" aria-labelledby="subjects-h">
+<div class="sec-head"><h2 id="subjects-h">과목마다 되는 것과 안 되는 것</h2><p>2028학년도 수능부터 적용되는 2022 개정 교육과정 범위에서 만듭니다.</p></div>
+<table class="subjects"><thead><tr><th scope="col">과목</th><th scope="col">만들 수 있는 것</th><th scope="col">아직 안 되는 것</th></tr></thead><tbody>
+<tr><th scope="row">국어</th><td><span class="m-label" aria-hidden="true">만들 수 있는 것</span>독서 지문 세트(인문·사회·과학·기술·예술), 새로 쓴 문학 세트(시·소설·수필, 작품 묶음)</td><td><span class="m-label" aria-hidden="true">아직 안 되는 것</span>이미 있는 문학 작품을 쓰는 문항, 희곡, 고전 문학, 화법과 언어, 작문</td></tr><tr><th scope="row">수학</th><td><span class="m-label" aria-hidden="true">만들 수 있는 것</span>대수, 미적분Ⅰ, 확률과 통계의 객관식·단답형 문항. 함수의 그래프, 확률분포표, 정규분포표도 넣습니다.</td><td><span class="m-label" aria-hidden="true">아직 안 되는 것</span>도형 그림, 증명 과정의 빈칸, 여러 문항이 자료를 함께 쓰는 세트. 공통수학은 선수 지식으로만 다룹니다.</td></tr><tr><th scope="row">영어</th><td><span class="m-label" aria-hidden="true">만들 수 있는 것</span>읽기 문항(요지, 주제, 제목, 함축 의미, 빈칸 추론, 글의 순서, 문장 삽입). 한 지문에 한 문항도, 여러 문항도 됩니다.</td><td><span class="m-label" aria-hidden="true">아직 안 되는 것</span>듣기는 만들지 않습니다. 어법, 어휘, 내용 일치, 도표, 안내문, 무관한 문장, 요약문</td></tr><tr><th scope="row">한국사</th><td><span class="m-label" aria-hidden="true">만들 수 있는 것</span>자료 해석, 인물·단체, 시기 판단, 사건 순서, 연표 문항. 글, 대화, 카드, 표, 연표, 스스로 옮긴 사료를 씁니다.</td><td><span class="m-label" aria-hidden="true">아직 안 되는 것</span>지도와 유물·유적 사진을 쓰는 문항</td></tr><tr><th scope="row">통합사회</th><td><span class="m-label" aria-hidden="true">만들 수 있는 것</span>자료 분석·개념 문항. 표, 꺾은선·막대·띠·원 그래프, 글, 발언을 씁니다.</td><td><span class="m-label" aria-hidden="true">아직 안 되는 것</span>지도, 인구 피라미드, 기후 그래프, 산점도</td></tr><tr><th scope="row">통합과학</th><td><span class="m-label" aria-hidden="true">만들 수 있는 것</span>개념·자료 해석·실험·계산 문항. &lt;보기&gt;, 학생 대화, 선다형, 값 고르기. 표, 실험 과정과 결과, 그래프, 막대, 입자 모형, 전자 배치 모형, 주기율표, 스펙트럼, 생태 피라미드, 흐름도, 낙하, 수평면 운동, 지층을 넣습니다.</td><td><span class="m-label" aria-hidden="true">아직 안 되는 것</span>지도와 위성 사진, 세포와 단백질 그림, 실험 장치 그림, 판의 경계 단면. 한글 파일</td></tr>
+</tbody></table>
+</section>
+
+<section class="wrap sec split" id="faq" aria-labelledby="faq-h">
+<div class="aside"><h2 id="faq-h">자주 묻는 것</h2></div>
+<div class="faq"><details><summary>지금 바로 쓸 수 있나요?</summary><p>아직 공개 서비스 전입니다. 연결 주소와 열쇠, 검수 화면 아이디를 해안에서 받아야 쓸 수 있습니다. <a href="https://haean.io">haean.io</a>로 문의해 주세요.</p></details><details><summary>Claude 앱에서도 되나요?</summary><p>지금까지 연결을 확인한 프로그램은 Claude Code입니다. Claude 데스크톱 앱과 웹은 아직 확인하지 않았습니다.</p></details><details><summary>문항은 누가 쓰나요?</summary><p>선생님의 Claude가 씁니다. 해안 서버는 점검, 재계산, 보관, 검수 기록, 조판을 맡고 AI 모델을 부르지 않습니다.</p></details><details><summary>점검을 통과하면 검수를 안 해도 되나요?</summary><p>검수가 필요합니다. 서버는 계산과 형식을 확인하고, 확인하지 못한 것은 사람이 확인할 것으로 남깁니다. 승인과 확정은 배정받은 검수자가 웹에서 합니다.</p></details><details><summary>Claude에게 승인해 달라고 하면 되나요?</summary><p>승인과 확정은 Claude로 할 수 없습니다. 배정받은 검수자가 웹에 로그인해서 합니다.</p></details><details><summary>한 문항을 고치면 처음부터 다시 검수하나요?</summary><p>고친 문항만 승인이 풀립니다. 고치기 전 판본도 덮어쓰지 않고 남겨 두어 바뀐 곳을 견줄 수 있습니다.</p></details><details><summary>결과는 어떤 파일로 나오나요?</summary><p>문제지와 해설지 PDF가 나옵니다. 확정하기 전 파일에는 ‘초안’이 찍힙니다. 통합사회는 한글 파일(HWPX)도 나오는데, 한글 프로그램에서 여는 확인이 남아 있어 시험 중입니다.</p></details></div>
+</section>
+
+<section class="wrap sec" aria-labelledby="next-h">
+<div class="next"><h2 id="next-h">이어서 보기</h2>
+<ul><li><a href="video/"><b>설치 영상</b><span>연결부터 확정까지 따라 하기</span></a></li>
+<li><a href="samples/"><b>예시 문항지</b><span>여섯 과목 문제지와 해설지 PDF</span></a></li>
+<li><a href="https://haean.io"><b>haean.io</b><span>연결 주소와 열쇠 문의</span></a></li></ul></div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap">
+<div><a class="logo" href="./">해안 커넥터</a><p>공개 서비스를 준비하고 있습니다. 연결 주소와 열쇠는 해안에서 받습니다.</p></div>
+<nav aria-label="아래쪽 메뉴"><ul><li><a href="./">사용법</a></li><li><a href="samples/">예시 문항지</a></li><li><a href="video/">설치 영상</a></li><li><a href="https://haean.io">연결 문의 haean.io</a></li></ul></nav>
+</div>
+</footer>
+<p class="sr" id="say" role="status"></p>
+</body>
+</html>
