@@ -3,51 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>설치 영상 · 해안 커넥터</title>
-<meta name="description" content="Claude Code에 해안 커넥터를 연결하고 시험지를 만들어 웹에서 확정하기까지, 영상과 장면별 글로 안내합니다.">
+<title>해안 커넥터</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#ffffff">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ko_KR">
-<meta property="og:site_name" content="해안 커넥터">
-<meta property="og:title" content="설치 영상 · 해안 커넥터">
-<meta property="og:description" content="Claude Code에 해안 커넥터를 연결하고 시험지를 만들어 웹에서 확정하기까지, 영상과 장면별 글로 안내합니다.">
-<meta property="og:image" content="https://younghwankil.github.io/haean-connector-guide/assets/video/guide-poster.jpg">
-<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
-<link rel="preload" href="../assets/fonts/haean-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css">
-<script src="../assets/js/site.js" defer></script>
+<link rel="canonical" href="https://ax.haean.io/connector/video">
+<meta http-equiv="refresh" content="0; url=https://ax.haean.io/connector/video">
+<script>location.replace("https://ax.haean.io/connector/video" + location.hash)</script>
 </head>
-<body>
-<a class="skip" href="#main">본문으로 건너뛰기</a>
-<header class="gnb">
-<div class="wrap gnb-bar">
-<a class="logo" href="../">해안 커넥터</a>
-<nav class="menu" aria-label="주 메뉴"><a href="../">사용법</a><a href="../samples/">예시 문항지</a><a href="../video/" aria-current="page">설치 영상</a><a href="https://haean.io">haean.io</a></nav>
-<details class="m-menu"><summary>메뉴</summary><nav aria-label="주 메뉴"><a href="../">사용법</a><a href="../samples/">예시 문항지</a><a href="../video/" aria-current="page">설치 영상</a><a href="https://haean.io">haean.io</a></nav></details>
-</div>
-</header>
-<main id="main" tabindex="-1">
-<section class="wrap page-head" aria-labelledby="h1"><h1 id="h1">설치부터 확정까지 영상으로</h1>
-<p class="lead">Claude Code에 해안 커넥터를 연결하고, 시험지를 만들어 웹에서 확정하는 순서를 보여 드립니다.</p>
-<div class="stage player"><video controls playsinline preload="metadata" poster="../assets/video/guide-poster.jpg" aria-label="해안 커넥터 설치와 사용 안내 영상">
-<source src="../assets/video/guide.mp4" type="video/mp4"><source src="../assets/video/guide.webm" type="video/webm">
-<track kind="captions" src="../assets/video/guide.vtt" srclang="ko" label="한국어" default>
-<a href="../assets/video/guide.mp4">영상 내려받기</a></video>
-<p class="small" id="video-off" hidden>영상을 열지 못했습니다. 아래 글에서 같은 순서를 보실 수 있습니다.</p></div></section>
-<section class="wrap sec" aria-labelledby="sc"><div class="sec-head"><h2 id="sc">장면별 안내</h2><p>영상을 멈추지 않고 따라 할 수 있게 순서와 입력할 말을 적었습니다.</p></div>
-<ol class="scenes"><li><h3>설치와 로그인</h3><div><p>Claude Code를 설치하고 로그인합니다. <a href="https://code.claude.com/docs">공식 문서</a>에 운영체제별 설치 방법이 있습니다.</p></div></li><li><h3>해안 커넥터 연결</h3><div><p>터미널에 연결 명령을 붙여 넣습니다. Claude 앱이라면 커넥터 설정에 https://ax.haean.io/mcp 주소를 넣습니다.</p><div class="code" data-name="연결 명령"><pre><code>claude mcp add <span>--transport</span> http haean https://ax.haean.io/mcp</code></pre></div></div></li><li><h3>로그인과 연결 허락</h3><div><p>claude를 켜고 /mcp를 입력해 haean을 고릅니다. 브라우저가 열리면 해안 계정으로 들어가거나 새로 가입하고 <b class="ui">연결하기</b>를 누릅니다.</p><div class="code short" data-name="확인 명령"><pre><code>/mcp</code></pre></div></div></li><li><h3>시험지 만들기</h3><div><p>만들고 싶은 시험지를 말합니다. Claude가 문항을 쓰고, 해안 서버가 점검해 저장합니다. 다 되면 검수 주소를 알려 줍니다.</p><div class="code short" data-name="요청 문장"><pre><code>통합사회 5문항 만들어 줘</code></pre></div></div></li><li><h3>로그인과 검수 요청</h3><div><p>검수 주소를 열고 연결할 때 쓴 해안 계정으로 로그인합니다. 문항을 읽어 보고 <b class="ui">검수 요청</b>을 누르면 운영자가 검수자를 정합니다.</p></div></li><li><h3>승인과 의견</h3><div><p>검수자가 문항마다 승인하거나, 고칠 자리를 골라 의견을 남깁니다.</p></div></li><li><h3>의견 반영</h3><div><p>선생님이 Claude에게 말하면 고친 문항만 바뀐 새 판본이 나옵니다. 앞 판본은 그대로 남습니다.</p><div class="code short" data-name="요청 문장"><pre><code>검수 의견 반영해 줘</code></pre></div></div></li><li><h3>비교와 확정</h3><div><p>검수자가 앞 판본과 견주어 의견을 닫고, 모두 승인한 뒤 <b class="ui">시험지 확정</b>을 누릅니다. 그다음 Claude에게 말하면 확정본이 나옵니다.</p><div class="code short" data-name="요청 문장"><pre><code>승인된 시험지 뽑아 줘</code></pre></div></div></li></ol></section>
-<section class="wrap sec" aria-labelledby="next-h"><div class="next"><h2 id="next-h">이어서 보기</h2>
-<ul><li><a href="../#review"><b>검수 화면 자세히 보기</b><span>단계마다 실제 화면으로 설명합니다</span></a></li>
-<li><a href="../samples/"><b>예시 문항지</b><span>여섯 과목 문제지와 해설지 PDF</span></a></li>
-<li><a href="https://ax.haean.io/connector"><b>커넥터 시작하기</b><span>가입, 연결 주소, 내 이용 상태</span></a></li></ul></div></section>
-</main>
-<footer class="foot">
-<div class="wrap">
-<div><a class="logo" href="../">해안 커넥터</a><p>ax.haean.io/connector에서 가입하고 바로 시작할 수 있습니다.</p></div>
-<nav aria-label="아래쪽 메뉴"><ul><li><a href="../">사용법</a></li><li><a href="../samples/">예시 문항지</a></li><li><a href="../video/">설치 영상</a></li><li><a href="https://ax.haean.io/connector">커넥터 시작하기</a></li></ul></nav>
-</div>
-</footer>
-<p class="sr" id="say" role="status"></p>
-</body>
+<body><p><a href="https://ax.haean.io/connector/video">ax.haean.io/connector/video</a>로 옮겼습니다.</p></body>
 </html>
