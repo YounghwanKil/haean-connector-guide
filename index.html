@@ -68,14 +68,14 @@
 </section>
 
 <section class="wrap sec split" id="connect" aria-labelledby="connect-h">
-<div class="aside"><h2 id="connect-h">Claude Code에 연결하기</h2>
-<p>시작하기 전에 해안에서 연결 주소와 열쇠를 받아 주세요. 지금은 공개 서비스 전이라 해안이 직접 드립니다.</p>
-<div class="btns"><a class="btn" href="https://haean.io">연결 문의하기</a><a class="btn sub" href="video/">영상으로 보기</a></div></div>
+<div class="aside"><h2 id="connect-h">내 Claude에 연결하기</h2>
+<p>휴대폰 번호로 해안 계정을 만들고 주소 하나를 Claude에 넣으면 됩니다. 시험지 3부까지 무료이고 결제 정보는 받지 않습니다.</p>
+<div class="btns"><a class="btn" href="https://ax.haean.io/connector">가입하고 시작하기</a><a class="btn sub" href="video/">영상으로 보기</a></div></div>
 <ol class="steps">
-<li><h3>Claude Code를 설치하고 로그인합니다</h3><p>설치 방법은 <a href="https://code.claude.com/docs">Claude Code 공식 문서</a>를 따라 주세요.</p></li>
-<li><h3>터미널에 연결 명령을 붙여 넣습니다</h3><p>밑줄 친 두 곳을 받은 주소와 열쇠로 바꿔 주세요.</p><div class="code" data-name="연결 명령"><pre><code>claude mcp add <span>--transport</span> http haean <mark>https://connector.example.com</mark>/mcp <span>--header</span> "Authorization: Bearer <span><mark>받은 열쇠</mark>"</span></code></pre></div>
-<p class="note">열쇠는 비밀번호와 같습니다. 메신저나 화면 공유에 드러나지 않게 해 주세요.</p></li>
-<li><h3>연결됐는지 확인합니다</h3><p>터미널에서 <kbd>claude</kbd>를 켜고 아래처럼 입력합니다. 목록에 haean이 연결됨으로 나오면 됩니다.</p><div class="code short" data-name="확인 명령"><pre><code>/mcp</code></pre></div></li>
+<li><h3>Claude에 해안 주소를 넣습니다</h3><p>Claude 앱이나 웹에서는 <a href="https://claude.ai/customize/connectors">커넥터 설정</a>을 열고 <b class="ui">Add</b>, <b class="ui">Add custom connector</b>를 차례로 눌러 아래 주소를 붙여 넣습니다.</p><div class="code" data-name="커넥터 주소"><pre><code>https://ax.haean.io/mcp</code></pre></div></li>
+<li><h3>Claude Code라면 명령 한 줄로 넣습니다</h3><p>앱에 넣었으면 건너뜁니다. 터미널에 아래 줄을 붙여 넣고 <kbd>claude</kbd>를 켠 뒤 <kbd>/mcp</kbd>에서 haean을 고릅니다.</p><div class="code" data-name="연결 명령"><pre><code>claude mcp add <span>--transport</span> http haean https://ax.haean.io/mcp</code></pre></div></li>
+<li><h3>해안 계정으로 로그인하고 연결을 허락합니다</h3><p><b class="ui">Connect</b>를 누르면 해안 화면이 열립니다. 계정이 없으면 그 자리에서 가입하고 <b class="ui">연결하기</b>를 누릅니다.</p>
+<p class="note">회사나 학교의 Team, Enterprise 계정은 관리자가 조직 설정에서 먼저 추가해야 합니다.</p></li>
 <li><h3>만들고 싶은 시험지를 말합니다</h3><p>과목과 문항 수를 말하면 됩니다. 난도나 자료 종류를 함께 말해도 좋습니다.</p><div class="code short" data-name="요청 문장"><pre><code>통합사회 5문항 만들어 줘</code></pre></div></li>
 </ol>
 </section>
@@ -83,7 +83,7 @@
 <section class="wrap sec" id="review" aria-labelledby="review-h">
 <div class="sec-head"><h2 id="review-h">웹에서 검수하고 확정하기</h2><p>아래는 통합과학 5문항을 처음부터 끝까지 검수한 실제 화면입니다. 이름은 예시로 바꿨습니다.</p></div>
 <ol class="tour">
-<li><div><p class="who">선생님</p><h3>검수 주소로 들어가 검수를 요청합니다</h3><p>Claude가 시험지를 만들면 검수 주소를 알려 줍니다. 해안에서 받은 아이디와 비밀번호로 로그인하세요.</p><p>문항을 읽어 보고 <b class="ui">검수 요청</b>을 누르면 운영자가 검수자를 정합니다.</p></div>
+<li><div><p class="who">선생님</p><h3>검수 주소로 들어가 검수를 요청합니다</h3><p>Claude가 시험지를 만들면 검수 주소를 알려 줍니다. 연결할 때 쓴 해안 계정으로 로그인하세요.</p><p>문항을 읽어 보고 <b class="ui">검수 요청</b>을 누르면 운영자가 검수자를 정합니다.</p></div>
 <a class="shot" href="assets/img/tour-request.webp"><picture><source media="(max-width: 767.98px)" srcset="assets/img/tour-request-m.webp" width="1090" height="440"><img src="assets/img/tour-request.webp" width="1600" height="1014" loading="lazy" alt="4번 문항 옆에 지금 할 일과 검수 요청 단추, 기계 점검 결과가 나온 선생님 화면"></picture><span class="sr">크게 보기</span></a></li><li><div><p class="who">검수자</p><h3>문항마다 승인하거나 의견을 남깁니다</h3><p>고칠 곳이 있으면 선지나 보기를 눌러 자리를 고르고 이유와 제안을 적습니다.</p><p>문제가 없는 문항은 <b class="ui">승인</b>을 누릅니다.</p></div>
 <a class="shot" href="assets/img/tour-issue.webp"><picture><source media="(max-width: 767.98px)" srcset="assets/img/tour-issue-m.webp" width="1090" height="820"><img src="assets/img/tour-issue.webp" width="1600" height="1014" loading="lazy" alt="보기 ㄴ을 고르고 선생님께 보낼 이유와 제안을 적은 검수자 화면"></picture><span class="sr">크게 보기</span></a></li><li><div><p class="who">선생님</p><h3>Claude에게 고쳐 달라고 말합니다</h3><p>검수자가 남긴 의견이 <b class="ui">지금 할 일</b>에 모입니다.</p><p>Claude에게 “검수 의견 반영해 줘”라고 말하면 고친 문항만 바뀐 새 판본이 나옵니다.</p></div>
 <a class="shot" href="assets/img/tour-feedback.webp"><picture><source media="(max-width: 767.98px)" srcset="assets/img/tour-feedback-m.webp" width="1090" height="550"><img src="assets/img/tour-feedback.webp" width="1600" height="1014" loading="lazy" alt="검수자가 보낸 의견 1건과 Claude에게 할 말이 안내된 선생님 화면"></picture><span class="sr">크게 보기</span></a></li><li><div><p class="who">검수자</p><h3>앞 판본과 견주어 봅니다</h3><p><b class="ui">판본 비교</b>에서 바뀐 문항과 바뀐 낱말을 봅니다. 이 예시는 4번만 바뀌었고 나머지 문항은 승인이 그대로입니다.</p><p>확인했으면 의견을 <b class="ui">해결로 닫기</b>로 닫습니다.</p></div>
@@ -101,20 +101,20 @@
 
 <section class="wrap sec split" id="faq" aria-labelledby="faq-h">
 <div class="aside"><h2 id="faq-h">자주 묻는 것</h2></div>
-<div class="faq"><details><summary>지금 바로 쓸 수 있나요?</summary><p>아직 공개 서비스 전입니다. 연결 주소와 열쇠, 검수 화면 아이디를 해안에서 받아야 쓸 수 있습니다. <a href="https://haean.io">haean.io</a>로 문의해 주세요.</p></details><details><summary>Claude 앱에서도 되나요?</summary><p>지금까지 연결을 확인한 프로그램은 Claude Code입니다. Claude 데스크톱 앱과 웹은 아직 확인하지 않았습니다.</p></details><details><summary>문항은 누가 쓰나요?</summary><p>선생님의 Claude가 씁니다. 해안 서버는 점검, 재계산, 보관, 검수 기록, 조판을 맡고 AI 모델을 부르지 않습니다.</p></details><details><summary>점검을 통과하면 검수를 안 해도 되나요?</summary><p>검수가 필요합니다. 서버는 계산과 형식을 확인하고, 확인하지 못한 것은 사람이 확인할 것으로 남깁니다. 승인과 확정은 배정받은 검수자가 웹에서 합니다.</p></details><details><summary>Claude에게 승인해 달라고 하면 되나요?</summary><p>승인과 확정은 Claude로 할 수 없습니다. 배정받은 검수자가 웹에 로그인해서 합니다.</p></details><details><summary>한 문항을 고치면 처음부터 다시 검수하나요?</summary><p>고친 문항만 승인이 풀립니다. 고치기 전 판본도 덮어쓰지 않고 남겨 두어 바뀐 곳을 견줄 수 있습니다.</p></details><details><summary>결과는 어떤 파일로 나오나요?</summary><p>문제지와 해설지 PDF가 나옵니다. 확정하기 전 파일에는 ‘초안’이 찍힙니다. 통합사회는 한글 파일(HWPX)도 나오는데, 한글 프로그램에서 여는 확인이 남아 있어 시험 중입니다.</p></details></div>
+<div class="faq"><details><summary>지금 바로 쓸 수 있나요?</summary><p>네. <a href="https://ax.haean.io/connector">ax.haean.io/connector</a>에서 휴대폰 번호로 가입하면 시험지 3부까지 무료로 만들 수 있습니다. 더 쓰려면 contact@haean.io로 알려 주세요.</p></details><details><summary>Claude 앱에서도 되나요?</summary><p>Claude가 정한 방식(원격 MCP, OAuth)을 따라 같은 주소로 연결합니다. 해안이 처음부터 끝까지 써 본 것은 Claude Code입니다. 앱에서 막히면 contact@haean.io로 알려 주세요.</p></details><details><summary>문항은 누가 쓰나요?</summary><p>선생님의 Claude가 씁니다. 해안 서버는 점검, 재계산, 보관, 검수 기록, 조판을 맡고 AI 모델을 부르지 않습니다.</p></details><details><summary>점검을 통과하면 검수를 안 해도 되나요?</summary><p>검수가 필요합니다. 서버는 계산과 형식을 확인하고, 확인하지 못한 것은 사람이 확인할 것으로 남깁니다. 승인과 확정은 배정받은 검수자가 웹에서 합니다.</p></details><details><summary>Claude에게 승인해 달라고 하면 되나요?</summary><p>승인과 확정은 Claude로 할 수 없습니다. 배정받은 검수자가 웹에 로그인해서 합니다.</p></details><details><summary>한 문항을 고치면 처음부터 다시 검수하나요?</summary><p>고친 문항만 승인이 풀립니다. 고치기 전 판본도 덮어쓰지 않고 남겨 두어 바뀐 곳을 견줄 수 있습니다.</p></details><details><summary>결과는 어떤 파일로 나오나요?</summary><p>문제지와 해설지 PDF가 나옵니다. 확정하기 전 파일에는 ‘초안’이 찍힙니다. 통합사회는 한글 파일(HWPX)도 나오는데, 한글 프로그램에서 여는 확인이 남아 있어 시험 중입니다.</p></details></div>
 </section>
 
 <section class="wrap sec" aria-labelledby="next-h">
 <div class="next"><h2 id="next-h">이어서 보기</h2>
 <ul><li><a href="video/"><b>설치 영상</b><span>연결부터 확정까지 따라 하기</span></a></li>
 <li><a href="samples/"><b>예시 문항지</b><span>여섯 과목 문제지와 해설지 PDF</span></a></li>
-<li><a href="https://haean.io"><b>haean.io</b><span>연결 주소와 열쇠 문의</span></a></li></ul></div>
+<li><a href="https://ax.haean.io/connector"><b>커넥터 시작하기</b><span>가입, 연결 주소, 내 이용 상태</span></a></li></ul></div>
 </section>
 </main>
 <footer class="foot">
 <div class="wrap">
-<div><a class="logo" href="./">해안 커넥터</a><p>공개 서비스를 준비하고 있습니다. 연결 주소와 열쇠는 해안에서 받습니다.</p></div>
-<nav aria-label="아래쪽 메뉴"><ul><li><a href="./">사용법</a></li><li><a href="samples/">예시 문항지</a></li><li><a href="video/">설치 영상</a></li><li><a href="https://haean.io">연결 문의 haean.io</a></li></ul></nav>
+<div><a class="logo" href="./">해안 커넥터</a><p>ax.haean.io/connector에서 가입하고 바로 시작할 수 있습니다.</p></div>
+<nav aria-label="아래쪽 메뉴"><ul><li><a href="./">사용법</a></li><li><a href="samples/">예시 문항지</a></li><li><a href="video/">설치 영상</a></li><li><a href="https://ax.haean.io/connector">커넥터 시작하기</a></li></ul></nav>
 </div>
 </footer>
 <p class="sr" id="say" role="status"></p>
